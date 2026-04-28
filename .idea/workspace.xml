@@ -1,24 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="6e77b383-a70b-4134-bf3f-d4eeb1753f52" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/PythonProject10.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task1/GiftCard.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task2/1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task2/2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task2/3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task2/4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task3/1.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task3/2.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task3/3.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/img/task3/4.jpg" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/task1.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/task2.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/task3.py" afterDir="false" />
+    <list default="true" id="6e77b383-a70b-4134-bf3f-d4eeb1753f52" name="Changes" comment="add font">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/task3/Montserrat_Bold.ttf" beforeDir="false" afterPath="$PROJECT_DIR$/img/task3/Montserrat.ttf" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/img/task3/new_img.png" beforeDir="false" afterPath="$PROJECT_DIR$/img/task3/new_img.png" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/task3.py" beforeDir="false" afterPath="$PROJECT_DIR$/task3.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -35,6 +22,18 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
+  "lastFilter": {
+    "state": "OPEN",
+    "assignee": "diler546"
+  }
+}]]></component>
+  <component name="GithubPullRequestsUISettings"><![CDATA[{
+  "selectedUrlAndAccountId": {
+    "url": "https://github.com/diler546/PythonProject10.git",
+    "accountId": "ab44805f-a09a-4de7-be90-dd60a6edf5cc"
+  }
+}]]></component>
   <component name="ProjectColorInfo"><![CDATA[{
   "associatedIndex": 4
 }]]></component>
@@ -84,6 +83,19 @@
       <option name="presentableId" value="Default" />
       <updated>1777375989213</updated>
     </task>
+    <task id="LOCAL-00001" summary="add font">
+      <option name="closed" value="true" />
+      <created>1777393554262</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1777393554262</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="add font" />
+    <option name="LAST_COMMIT_MESSAGE" value="add font" />
   </component>
 </project>
